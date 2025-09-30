@@ -5,16 +5,14 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-    <!-- Number 1 -->
     <EditText
         android:id="@+id/editText_Num1"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="Enter number 1"
         android:inputType="numberDecimal"
-        android:layout_marginBottom="8dp" />
+        android:layout_marginBottom="16dp" />
 
-    <!-- Number 2 -->
     <EditText
         android:id="@+id/editText_Num2"
         android:layout_width="match_parent"
@@ -23,7 +21,6 @@
         android:inputType="numberDecimal"
         android:layout_marginBottom="16dp" />
 
-    <!-- Row of buttons -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -31,47 +28,82 @@
         android:gravity="center"
         android:layout_marginBottom="16dp">
 
-        <Button
+        <ImageButton
             android:id="@+id/button_add"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_weight="1"
-            android:text="Add"
+            android:src="@drawable/ic_add"
+            android:contentDescription="Add"
+            android:background="?selectableItemBackgroundBorderless"
             android:onClick="onAdd" />
 
-        <Button
+        <ImageButton
             android:id="@+id/button_sub"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_weight="1"
-            android:text="Sub"
+            android:src="@drawable/ic_remove"
+            android:contentDescription="Subtract"
+            android:background="?selectableItemBackgroundBorderless"
             android:onClick="onSub" />
 
-        <Button
+        <ImageButton
             android:id="@+id/button_mul"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_weight="1"
-            android:text="Mul"
+            android:src="@drawable/ic_multiply"
+            android:contentDescription="Multiply"
+            android:background="?selectableItemBackgroundBorderless"
             android:onClick="onMul" />
 
-        <Button
+        <ImageButton
             android:id="@+id/button_div"
             android:layout_width="0dp"
-            android:layout_height="wrap_content"
+            android:layout_height="48dp"
             android:layout_weight="1"
-            android:text="Div"
+            android:src="@drawable/ic_divide"
+            android:contentDescription="Divide"
+            android:background="?selectableItemBackgroundBorderless"
             android:onClick="onDiv" />
     </LinearLayout>
 
-    <!-- Read-only answer -->
     <TextView
         android:id="@+id/textView_Answer"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:text="Answer:"
         android:textSize="20sp"
-        android:focusable="false"
-        android:clickable="false" />
+        android:layout_marginBottom="12dp" />
+
+    <TextView
+        android:id="@+id/deviceInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Device info will show here"
+        android:textSize="14sp"
+        android:layout_marginBottom="24dp" />
+
+    <ImageView
+        android:id="@+id/logoImage"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="App Logo"
+        android:scaleType="centerInside"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/myName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="20dp"
+        android:text="Esraa Abdelmoein"
+        android:textColor="#000000"
+        android:textSize="24sp"
+        android:textStyle="bold" />
 
 </LinearLayout>
